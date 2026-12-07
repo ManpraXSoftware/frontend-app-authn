@@ -555,7 +555,7 @@ span {
 }
 .login-upper-logo p.login-language-notice {
     color: #000;
-    background-color: #fff8c5;
+    background-color: #FFEE88;
     border: 1px solid #8a6d00;
     border-radius: 4px;
     padding: 10px 14px;
@@ -573,4 +573,9 @@ span {
 
 .login-upper-logo .login-language-notice span {
     display: inline;
+}
+
+.login-language-notice span strong::before,
+.login-language-notice span strong::after {
+    content: " ";
 }
