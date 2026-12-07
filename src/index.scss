@@ -553,3 +553,24 @@ span {
 #error_msg a {
     cursor: pointer;
 }
+.login-upper-logo p.login-language-notice {
+    color: #000;
+    background-color: #fff8c5;
+    border: 1px solid #8a6d00;
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-family: 'Segoe UI';
+    text-align: left;
+}
+
+.login-upper-logo .login-language-notice:focus-visible {
+    outline: 3px solid #000;
+    outline-offset: 2px;
+}
+
+.login-upper-logo .login-language-notice span {
+    display: inline;
+}

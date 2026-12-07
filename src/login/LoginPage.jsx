@@ -299,6 +299,11 @@ import axios from 'axios';
               Subodha is a learning management system containing accessible resources for students with visual impairments and their educators.
             </span>
           </p>
+          {getConfig().SITE_NOTICE_MESSAGE && (
+            <p className="login-language-notice" tabIndex={0}>
+              <strong>Notice:</strong> <span dangerouslySetInnerHTML={{ __html: getConfig().SITE_NOTICE_MESSAGE }} />
+            </p>
+          )}
         </div>
         <div id="content-container">
           <div id="login-and-registration-container" className="login-register">
